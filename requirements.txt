@@ -1,0 +1,8 @@
+Flask
+flask-cors
+tensorflow
+keras
+cryptography
+numpy
+opencv-python
+Pillow
